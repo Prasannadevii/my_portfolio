@@ -35,13 +35,15 @@ The interactive 3D globe presents technologies including:
 -   Express.js
 -   MongoDB
 -   MySQL
--   Microsoft Azure
+-   Amazon web services(AWS)
 -   Git
 -   GitHub
 -   VS Code
 -   DSA
 -   Operating Systems
 -   Computer Networks
+-   OOP
+-   Language : Advanced in JAVA , Python
 
 The skills are distributed around a 3D sphere and use transparency and
 depth to create a three-dimensional appearance.
